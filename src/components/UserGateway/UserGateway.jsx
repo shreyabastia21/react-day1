@@ -1,7 +1,8 @@
 function AdminPanel() {
   return (
     <div className="admin">
-      <p>Admin Panel Access</p>
+      🔐 Admin Panel Access
+      <br />
       <small>Full system control enabled</small>
     </div>
   );
@@ -19,9 +20,8 @@ export default function UserGateway() {
   }
 
   return (
-    <div className="normal">
+    <div className="user-card">
       <h2>Welcome, {user.name}</h2>
-
       {user.role === "admin" && <AdminPanel />}
     </div>
   );
